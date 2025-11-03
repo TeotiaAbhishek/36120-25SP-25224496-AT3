@@ -1,0 +1,51 @@
+[build-system]
+requires = ["flit_core >=3.2,<4"]
+build-backend = "flit_core.buildapi"
+
+[project]
+name = "36120_25sp_25224496_at3"
+version = "0.0.1"
+description = "A short description of the project."
+authors = [
+  { name = "Abhishek Teotia(abhishek.teotia@student.uts.edu.au)" },
+]
+
+readme = "README.md"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    
+]
+requires-python = ">=3.11"
+
+
+[tool.ruff]
+line-length = 99
+src = ["36120_25sp_25224496_at3"]
+include = ["pyproject.toml", "36120_25sp_25224496_at3/**/*.py"]
+
+[tool.ruff.lint]
+extend-select = ["I"]  # Add import sorting
+
+[tool.ruff.lint.isort]
+known-first-party = ["36120_25sp_25224496_at3"]
+force-sort-within-sections = true
+
+
+[tool.poetry.dependencies]
+pandas = "2.2.2"
+jupyterlab = "4.4.4"
+scikit-learn = "^1.5.1"
+streamlit = "1.36.0"
+plotly = "^5.24.1"
+altair = "5.3.0"
+requests = "2.32.3"
+matplotlib = "^3.9.2"
+seaborn = "^0.13.2"
+optuna = "^3.6.1"
+shap = "^0.46.0"
+xgboost = "^3.1.1"
+pmdarima = {version = "^2.0.4", extras = ["all"]}
+catboost = "^1.2.8"
+lightgbm = "^4.6.0"
+numpy = "^2.1.1"
+tensorflow = "^2.20.0"
